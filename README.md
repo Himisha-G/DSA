@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1447-simplified-fractions](https://github.com/Himisha-G/DSA/tree/master/1447-simplified-fractions) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Himisha-G/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Himisha-G/DSA/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
+| [3894-traffic-signal-color](https://github.com/Himisha-G/DSA/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1025-divisor-game](https://github.com/Himisha-G/DSA/tree/master/1025-divisor-game) |
 | [1447-simplified-fractions](https://github.com/Himisha-G/DSA/tree/master/1447-simplified-fractions) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Himisha-G/DSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3894-traffic-signal-color](https://github.com/Himisha-G/DSA/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -140,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2460-apply-operations-to-an-array](https://github.com/Himisha-G/DSA/tree/master/2460-apply-operations-to-an-array) |
 | [2596-check-knight-tour-configuration](https://github.com/Himisha-G/DSA/tree/master/2596-check-knight-tour-configuration) |
+| [3894-traffic-signal-color](https://github.com/Himisha-G/DSA/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
