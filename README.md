@@ -190,4 +190,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Himisha-G/DSA/tree/master/1267-count-servers-that-communicate) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Himisha-G/DSA/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Himisha-G/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
